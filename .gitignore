@@ -1,0 +1,5 @@
+# Ignore everything except docs
+*
+!*.md
+!.gitignore
+!README.md
